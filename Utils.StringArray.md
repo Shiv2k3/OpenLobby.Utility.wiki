@@ -12,7 +12,7 @@ ByteMember Count { get; init; }
 static int LengthRequirement(params string[] strings)
 ```
 #### Exceptions
-- `NullReference` - `segment` or `string` was null, both must be provided to encode/decode.
+- `NullReference` - `segment` or `strings` was null, both must be provided to encode/decode.
 - `SegmentOutOfRange` - `segment` must have exact required length, use `StringArray.GetRequiredLength` to get exact length.
 - `StringArrayOutOfRange` - `strings` was longer than  255 elements.
 - `StringOutOfRange` - a string was longer than 255 bytes.
